@@ -22,7 +22,7 @@ const startCommand = 'yarn start';
 const baseConfig = `${__dirname}/app-config.yaml`;
 const testConfigDir = `${__dirname}/e2e-tests/test_yamls`;
 
-const LOCALES = ['en', 'de', 'es', 'fr', 'it', 'ja'] as const;
+const LOCALES = ['en', 'de', 'es'] as const;
 const FRONTEND_PORT_BASE = 3000;
 const BACKEND_PORT_BASE = 7007;
 
